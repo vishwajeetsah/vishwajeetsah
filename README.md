@@ -1,26 +1,105 @@
-# Vishwajeet Sah
+<p align="center">
+  <a href="https://github.com/vishwajeetsah"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Vishwajeet%20Sah&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Law%20Student%20%C2%B7%20AI-Native%20Developer&descSize=24&descAlignY=64" width="100%" alt="Vishwajeet Sah, Law Student and AI-Native Developer" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+law+x+ai+for+access+to+justice.;%3E+building+legaltech+for+india.;%3E+ek+bharat%2C+shreshtha+bharat." width="100%" alt="Law x AI for access to justice" />
+</p>
 
-**Law student building technology for access to justice.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishwajeetsah"><img src="https://img.shields.io/badge/LinkedIn-A21517?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://vishwajeetsah.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-A21517?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:y23190549@gmail.com"><img src="https://img.shields.io/badge/Email-A21517?style=for-the-badge" alt="Email" /></a>
+</p>
 
-4th-year B.A. LL.B. (Hons), Dr. Harisingh Gour Vishwavidyalaya (Central University), Sagar
-· Para Legal Volunteer, DLSA Sagar · Google Campus Ambassador 2026
+<p align="center">
+  <img src="https://img.shields.io/badge/%2311-Google_Student_Ambassador_India-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Google Student Ambassador India Rank 11" />
+  <img src="https://img.shields.io/badge/5950_Points-The_Legend_Tier-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="5950 points, The Legend tier" />
+  <img src="https://img.shields.io/badge/Section_12-Free_Legal_Aid-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Section 12 Free Legal Aid" />
+</p>
 
-**Interests for further study:** AI governance & public policy, law & technology, public-private partnerships (PPP), legal aid systems, consumer law, and public institutions
+## 🧬 about
 
----
+```python
+me = {
+    "does":     "law student building technology for access to justice",
+    "based":    "Sagar, Madhya Pradesh, India",
+    "was":      "intern @ Ministry of Law and Justice, DLSA Sagar, Supreme Court advocate office",
+    "degree":   "B.A. LL.B. (Hons), Dr. Harisingh Gour Vishwavidyalaya, Sagar",
+    "learning": "AI/ML, legaltech, public policy and open source",
+    "speaks":   ["Hindi", "English", "Hinglish"],
+    "pronouns": "he/him",
+}
+```
 
-## What I'm building
+<details>
+<summary><b>🌱 how I got here. click for the short version</b></summary>
+<br />
+<table>
+  <tr><td><b>2023</b></td><td>Shifted from science to law through CUET, joined B.A. LL.B. (Hons) at a Central University.</td></tr>
+  <tr><td><b>2024-25</b></td><td>Interned with a Supreme Court Senior Advocate, DLSA Sagar, Consumer Forum and Ministry of Law and Justice.</td></tr>
+  <tr><td><b>2026</b></td><td>Para Legal Volunteer, Google Student Ambassador, NCC cadet, building LegalAid India, NyaySetu and NyayAgent.</td></tr>
+</table>
+</details>
 
-- **NyayAgent** — Agentic AI + ML legal-aid assistant: TF-IDF/Logistic-Regression classifier routes plain-language (English/Hinglish) problems into DLSA matter categories, planner–executor agent checks Section 12 eligibility, builds document checklists and next steps; optional Google Gemini hook. [github.com/vishwajeetsah/nyayagent](https://github.com/vishwajeetsah/nyayagent)
-- **BailSetu** — Custody-time tracker + bail draft assistant for undertrials under S.479 BNSS: triage engine, reasoning in plain language, draft bail applications, hash-chained audit log, English/हिन्दी views. Built for MY Bharat Hack for Social Cause 2027.
-- **LegalAid India** — Pan-India legal aid eligibility checker under Section 12 of the Legal Services Authorities Act: three eligibility questions first, then one printable application for the nearest DLSA office. Live at [vishwajeetsah.github.io/legalaid-mp](https://vishwajeetsah.github.io/legalaid-mp/).
-- **Machine learning from scratch** — k-means, CART decision trees & random forests, collaborative-filtering recommenders, time-series forecasting — all in NumPy.
-- **LLM tooling** — mini-rag (RAG Q&A over your own documents, no API key needed), llm-eval-kit, prompt-playground.
+## 💼 experience
 
-## Beyond code
+<table>
+  <tr>
+    <td width="36%" valign="top"><b>Para Legal Volunteer</b><br /><sub>DLSA Sagar · 2026</sub></td>
+    <td valign="top">Legal awareness and access-to-justice work at district level.</td>
+  </tr>
+  <tr>
+    <td width="36%" valign="top"><b>Google Student Ambassador</b><br /><sub>Team Gemini · 2026</sub></td>
+    <td valign="top">National Rank #11, 5,950 points, The Legend tier. Student programme, not direct Google employment.</td>
+  </tr>
+  <tr>
+    <td width="36%" valign="top"><b>Legal Intern</b><br /><sub>Ministry of Law and Justice, New Delhi</sub></td>
+    <td valign="top">Legislative and public-policy exposure at national level.</td>
+  </tr>
+</table>
 
-Legislative Intern, Ministry of Law & Justice · DLSA Sagar · Consumer Forum · Office of Sr. Advocate Pradeep Rai, Supreme Court · NCC Army Cadet · NSS Volunteer · Viksit Bharat Youth Parliament · RBI National Quiz.
+## 🚀 projects
 
-## Connect
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚖️ <a href="https://vishwajeetsah.github.io/legalaid-mp/">LegalAid India</a></h3>
+      <sub><b>Section 12 free legal aid · live demo</b></sub>
+      <p>Claim free legal aid with eligibility check, filled official form, document checklist and next-step kit.</p>
+      <p><code>React</code> <code>OCR</code> <code>LegalTech</code></p>
+      <a href="https://vishwajeetsah.github.io/legalaid-mp/"><img src="https://img.shields.io/badge/try_the_demo-A21517?style=for-the-badge" alt="Try the demo" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪔 <a href="https://github.com/vishwajeetsah/nyaysetu-agent">NyaySetu</a></h3>
+      <sub><b>Gemini 4 Sprints · Google Gurugram</b></sub>
+      <p>Hindi/Hinglish legal-aid assistant for citizens, presented at Google Gurugram.</p>
+      <p><code>Gemini</code> <code>React</code> <code>Cloud Run</code></p>
+      <a href="https://nyaysetu-agent-3274.ai.studio/"><img src="https://img.shields.io/badge/live_app-A21517?style=for-the-badge" alt="Live app" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/vishwajeetsah/nyayagent">NyayAgent</a></h3>
+      <sub><b>agentic legal-aid assistant</b></sub>
+      <p>Plain-language legal problems routed into DLSA matter categories with eligibility and next steps.</p>
+      <p><code>Python</code> <code>ML</code> <code>Agents</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📂 <a href="https://github.com/vishwajeetsah?tab=repositories">More Work</a></h3>
+      <sub><b>everything else</b></sub>
+      <p>LegalTech, ML, open-source and student-innovation projects live here.</p>
+    </td>
+  </tr>
+</table>
 
-- LinkedIn: [linkedin.com/in/vishwajeetsah](https://www.linkedin.com/in/vishwajeetsah)
+## 🧰 stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=dark" alt="Tech stack" />
+</p>
+
+<p align="center"><b>Working on something cool for access to justice? I'd love to hear about it.</b></p>
+
+<p align="center">
+  <a href="mailto:y23190549@gmail.com"><img src="https://img.shields.io/badge/say_hi-A21517?style=for-the-badge" alt="Email me" /></a>
+</p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:A21517,100:0A0A0A&height=90&section=footer&text=law%20x%20ai%20x%20justice&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Law x AI x Justice" /></p>
